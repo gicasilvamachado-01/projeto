@@ -1,0 +1,113 @@
+/* 1. Fonte Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+/* 2. Paleta de Cores em Variáveis (:root) */
+:root {
+    --cor-terracota: #d97757;
+    --cor-terracota-escura: #b85b3d;
+    --cor-creme: #fdf6f0;
+    --cor-areia: #f4e6d8;
+    --cor-grafite: #2d2a2e;
+    --cor-lavanda: #7c6a96;
+}
+
+/* Ajuste das variáveis quando o Modo Escuro está ativo */
+[data-bs-theme="dark"] {
+    --cor-creme: #232024;
+    --cor-areia: #2d292e;
+    --cor-grafite: #f2eef5;
+}
+
+/* 3. Estilos Gerais e Tipografia */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--cor-grafite);
+}
+
+.hero-gato {
+    background-color: var(--cor-creme);
+    padding: 90px 0 70px;
+}
+
+.secao-destaque {
+    background-color: var(--cor-areia);
+}
+
+/* 4. Botões Personalizados com :hover */
+.btn-gatinho {
+    background-color: var(--cor-terracota);
+    border-color: var(--cor-terracota);
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-gatinho:hover {
+    background-color: var(--cor-terracota-escura);
+    border-color: var(--cor-terracota-escura);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(217, 119, 87, 0.3);
+}
+
+/* 5. Cards com Efeito :hover */
+.card-gato {
+    border: 2px solid transparent;
+    border-radius: 16px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.img-card-gato {
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-gato:hover {
+    transform: translateY(-7px);
+    border-color: var(--cor-terracota);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.badge-tema {
+    background-color: var(--cor-lavanda);
+    color: #ffffff;
+}
+
+/* 6. Banner de Cookies */
+#cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1050;
+    display: none;
+}
+
+/* Altura uniforme e enquadramento limpo nas fotos do carrossel */
+.img-carrossel-gato {
+    height: 360px;
+    object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+    .img-carrossel-gato {
+        height: 250px;
+    }
+}
+
+.img-qualidade-topo {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.img-mito {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Fazer um Gato Feliz | MiauLar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🐾 MiauLar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuSite" aria-controls="menuSite" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuSite">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="motivos.html">Motivos para Adotar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="qualidades.html">Qualidades dos Gatos</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="cuidados.html">Como Fazer um Gato Feliz</a></li>
+                </ul>
+                <button id="btn-tema" class="btn btn-outline-secondary btn-sm" type="button">🌙 Modo Escuro</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gato text-center">
+        <div class="container" data-aos="fade-down">
+            <h1 class="display-5 fw-bold mb-3">Como Fazer um Gato Feliz?</h1>
+            <p class="lead mx-auto" style="max-width: 650px;">O primeiro passo para uma vida muito mais feliz.</p>
+        </div>
+    </header>
+
+
+
+<!-- FORMULÁRIO CTA + GIF AO LADO -->
+            <div class="row justify-content-center align-items-center g-4" data-aos="zoom-in">
+                <div class="col-lg-11">
+                    <div class="row align-items-center g-4">
+                        <!-- Coluna do GIF -->
+                        <div class="col-lg-6">
+                            <div class="p-3 p-md-4 rounded-4 secao-destaque shadow-sm text-center">
+                                <img
+                                    src="./img/gato.gif"
+                                    alt="Gato animado demonstrando carinho e tranquilidade"
+                                    class="img-fluid rounded-3 shadow-sm img-gif-cuidados">
+                            </div>
+                        </div>
+
+
+                        <!-- Coluna do Card do Formulário -->
+                        <div class="col-lg-6">
+                            <div class="p-4 p-md-5 rounded-4 secao-destaque shadow-sm">
+                                <h2 class="h4 fw-bold text-center mb-2">Quer adotar ou tirar dúvidas?</h2>
+                                <p class="text-center small mb-4">Preencha abaixo para receber nosso guia em PDF e contatos de abrigos.</p>
+                                <form id="form-adocao">
+                                    <div class="mb-3">
+                                        <label for="nome" class="form-label fw-bold">Seu Nome</label>
+                                        <input type="text" class="form-control" id="nome" placeholder="Ex: Maria Silva" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label fw-bold">Seu E-mail</label>
+                                        <input type="email" class="form-control" id="email" placeholder="maria@email.com" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="moradia" class="form-label fw-bold">Onde você mora?</label>
+                                        <select class="form-select" id="moradia">
+                                            <option value="apartamento">Apartamento (com ou sem tela)</option>
+                                            <option value="casa">Casa fechada</option>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="btn btn-gatinho w-100 py-2">Quero Adotar com Responsabilidade</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="fw-bold mb-1">🐾 MiauLar - Projeto Final Seduc 2026</p>
+            <div class="d-flex justify-content-center gap-3 small">
+                <a href="index.html" class="text-white text-decoration-none">Início</a>
+                <a href="motivos.html" class="text-white text-decoration-none">Motivos</a>
+                <a href="qualidades.html" class="text-white text-decoration-none">Qualidades</a>
+                <a href="cuidados.html" class="text-white text-decoration-none">Cuidados</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="bg-dark text-white p-3 shadow-lg border-top border-secondary">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+            <p class="mb-0 small">🍪 Este site utiliza cookies para lembrar suas preferências de navegação.</p>
+            <div class="d-flex gap-2">
+                <button id="aceitar-cookies" class="btn btn-gatinho btn-sm" type="button">Aceitar</button>
+                <button id="recusar-cookies" class="btn btn-outline-light btn-sm rounded-pill" type="button">Recusar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
